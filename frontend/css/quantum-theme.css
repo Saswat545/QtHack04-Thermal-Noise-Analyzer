@@ -1,0 +1,81 @@
+/* frontend/css/quantum-theme.css */
+@keyframes quantumPulse {
+    0% {
+        box-shadow: 0 0 5px rgba(51, 102, 255, 0.5);
+    }
+    100% {
+        box-shadow: 0 0 20px rgba(51, 102, 255, 0.8);
+    }
+}
+
+.card {
+    animation: quantumPulse 3s infinite alternate;
+}
+
+/* Quantum particle effects */
+@keyframes glow {
+    from {
+        filter: drop-shadow(0 0 2px cyan);
+    }
+    to {
+        filter: drop-shadow(0 0 8px magenta);
+    }
+}
+
+.quantum-particle {
+    animation: glow 1s infinite alternate;
+}
+
+/* Zero-point fluctuation effect */
+.zero-point {
+    position: relative;
+    overflow: hidden;
+}
+
+.zero-point::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0,255,255,0.1) 0%, transparent 70%);
+    animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Quantum mode indicator */
+.quantum-mode-active {
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+.classical-mode-active {
+    border: 2px solid #ffaa00;
+    box-shadow: 0 0 20px #ffaa00;
+}
+
+/* Heatmap overlay */
+.heatmap-overlay {
+    position: relative;
+}
+
+.heatmap-overlay::after {
+    content: 'Quantum Dominance Region';
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(0,0,0,0.7);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    pointer-events: none;
+}
